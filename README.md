@@ -1,91 +1,49 @@
-# Uday Teja - Developer Portfolio
+# Uday Teja Portfolio
 
-A responsive personal portfolio for **Uday Teja**, a Full Stack Developer and Software Engineer. The site uses a purple neon visual system, a responsive hero section, an animated local developer character, and resume-based project and experience sections.
-
-## Live Project
-
-- Portfolio: `https://uday-portfolio.base44.app/`
-- IntelliHire AI: `https://intellihire-ai-eight.vercel.app/`
+A responsive personal portfolio website for Uday Teja, built with a purple neon visual style and a locally hosted animated developer character.
 
 ## Features
 
-- Purple neon and glassmorphism interface
-- Responsive layouts for desktop, tablet, and mobile
-- Animated developer character loaded locally from a GIF
-- Hero section with GitHub and LinkedIn links
+- Neon purple portfolio interface
+- Responsive desktop, tablet, and mobile layouts
+- Hero section with animated developer character
 - About, experience, education, skills, projects, achievements, and contact sections
+- GitHub and LinkedIn links
+- IntelliHire AI live project link
 - Smooth hover and floating animations
-- Reduced-motion support for accessibility
-- No external frameworks or build tools required
+- Reduced-motion accessibility support
+- No frameworks or external runtime dependencies
 
-## Technology Stack
+## Built With
 
 - HTML5
 - CSS3
 - Vanilla JavaScript
-- Responsive CSS media queries
 - Local GIF animation asset
 
-## Featured Projects
+## Project Files
 
-### IntelliHire AI
-
-An AI recruitment platform with semantic resume-to-job-description scoring, speech-based mock interviews, analytics dashboards, and containerized full-stack services.
-
-**Stack:** React.js, Next.js, FastAPI, PostgreSQL, Tailwind CSS, Gemini AI APIs
-
-[Open IntelliHire AI](https://intellihire-ai-eight.vercel.app/)
-
-### MediFlow
-
-A role-based healthcare workflow and scheduling platform for clinical users, backed by REST APIs and Dockerized services.
-
-**Stack:** React.js, Spring Boot, MySQL, Docker
-
-[View MediFlow on GitHub](https://github.com/UdayTeja21/MediFlow-Healthcare-Workflow-Management-System)
-
-### Civix
-
-A civic engagement platform for petitions and real-time polling, designed to support more than 500 active users.
-
-**Stack:** React.js, Node.js, Express.js, MongoDB
-
-[View Civix on GitHub](https://github.com/UdayTeja21/Internship_Infosys_2025_Civix_Team_01)
-
-## Skills
-
-**Languages:** JavaScript, TypeScript, Python, Java, C, SQL, HTML5, CSS3
-
-**Frontend:** React.js, Next.js, React Native, Angular, Vite, Tailwind CSS, Bootstrap, Recharts, Framer Motion
-
-**Backend:** Node.js, Express.js, FastAPI, Spring Boot, REST APIs, Microservices, JWT, OAuth 2.0
-
-**Databases and DevOps:** PostgreSQL, MySQL, MongoDB, Docker, AWS, Firebase, GitHub Actions, CI/CD, Playwright
-
-**AI and Integrations:** Gemini API, OpenAI API, LangChain, prompt engineering, Zapier
+- `index.html` - Complete portfolio page with HTML, CSS, and JavaScript
+- `developer-character.gif` - Local animated character used in the hero section
 
 ## Run Locally
 
-No installation is required.
-
-1. Clone or download this repository.
-2. Keep `index.html` and `developer-character.gif` in the same folder.
-3. Open `index.html` directly in a browser.
-
-For a local server, run one of the following from the project folder:
+Open `index.html` directly in a browser, or start a local server:
 
 ```bash
 python -m http.server 5500
 ```
 
-Then open [http://localhost:5500](http://localhost:5500).
+Then visit [http://localhost:5500](http://localhost:5500).
 
-## Contact
+Keep `index.html` and `developer-character.gif` in the same directory so the hero animation loads correctly.
 
-- Email: [udayteja3104@gmail.com](mailto:udayteja3104@gmail.com)
-- LinkedIn: [uday-teja-248664245](https://linkedin.com/in/uday-teja-248664245)
-- GitHub: [UdayTeja21](https://github.com/UdayTeja21)
+## Links
 
-## License
+- [GitHub](https://github.com/UdayTeja21)
+- [LinkedIn](https://linkedin.com/in/uday-teja-248664245)
+- [IntelliHire AI](https://intellihire-ai-eight.vercel.app/)
 
-This portfolio is personal work by Uday Teja. Please contact me before reusing the design, content, or character asset.
+## Author
+
+Uday Teja - Full Stack Developer
